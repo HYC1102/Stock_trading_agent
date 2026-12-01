@@ -1110,8 +1110,37 @@
     {
       "date": "2026-11-27",
       "value": 6427.03
+    },
+    {
+      "date": "2026-11-30",
+      "value": 6395.76
     }
   ],
-  "pending": [],
-  "last_close": "2026-11-27"
+  "pending": [
+    {
+      "side": "BUY",
+      "ticker": "INSM",
+      "price_hint": 170.55,
+      "momentum": 100.0,
+      "sentiment": 56.4,
+      "combined": 82.6
+    },
+    {
+      "side": "BUY",
+      "ticker": "ZS",
+      "price_hint": 260.46,
+      "momentum": 75.0,
+      "sentiment": 53.9,
+      "combined": 66.6
+    },
+    {
+      "side": "BUY",
+      "ticker": "DIS",
+      "price_hint": 128.59,
+      "momentum": 50.0,
+      "sentiment": 59.0,
+      "combined": 53.6
+    }
+  ],
+  "last_close": "2026-11-30"
 }
