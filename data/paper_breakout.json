@@ -1182,6 +1182,20 @@
       "value": 6707.31
     }
   ],
-  "pending": [],
+  "pending": [
+    {
+      "side": "SELL",
+      "ticker": "ZS",
+      "reason": "1.5-ATR trail"
+    },
+    {
+      "side": "BUY",
+      "ticker": "LNG",
+      "price_hint": 326.09,
+      "momentum": 33.3,
+      "sentiment": 61.2,
+      "combined": 44.5
+    }
+  ],
   "last_close": "2026-12-03"
 }
