@@ -66,3 +66,4 @@ date,side,ticker,shares,price,value,reason,momentum,sentiment,combined
 2026-12-01,BUY,INSM,7.503,170.59,1279.86,breakout,100.0,56.4,82.6
 2026-12-01,BUY,ZS,5.052,253.32,1279.86,breakout,75.0,53.9,66.6
 2026-12-01,BUY,DIS,9.997,128.03,1279.86,breakout,50.0,59.0,53.6
+2026-12-08,SELL,ZS,5.052,275.0,1389.39,1.5-ATR trail,,,

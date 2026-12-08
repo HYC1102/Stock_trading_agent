@@ -1,7 +1,7 @@
 {
   "start_date": "2026-08-05",
   "capital": 8800.0,
-  "cash": 1210.5659504024948,
+  "cash": 2599.6752786203765,
   "positions": {
     "WBD": {
       "shares": 51.34237758550513,
@@ -13,7 +13,7 @@
       "shares": 1.3870066475907337,
       "entry": 952.47,
       "entry_date": "2026-11-13",
-      "hi": 1035.23
+      "hi": 1060.47998046875
     },
     "INSM": {
       "shares": 7.502568346591544,
@@ -21,17 +21,11 @@
       "entry_date": "2026-12-01",
       "hi": 170.77000427246094
     },
-    "ZS": {
-      "shares": 5.052317111487322,
-      "entry": 253.32,
-      "entry_date": "2026-12-01",
-      "hi": 302.75
-    },
     "DIS": {
       "shares": 9.99658766673976,
       "entry": 128.03,
       "entry_date": "2026-12-01",
-      "hi": 132.94
+      "hi": 133.07000732421875
     }
   },
   "trades": [
@@ -838,6 +832,18 @@
       "momentum": 50.0,
       "sentiment": 59.0,
       "combined": 53.6
+    },
+    {
+      "date": "2026-12-08",
+      "side": "SELL",
+      "ticker": "ZS",
+      "shares": 5.052,
+      "price": 275.0,
+      "value": 1389.39,
+      "reason": "1.5-ATR trail",
+      "momentum": "",
+      "sentiment": "",
+      "combined": ""
     }
   ],
   "equity": [
@@ -1188,14 +1194,12 @@
     {
       "date": "2026-12-07",
       "value": 6638.22
-    }
-  ],
-  "pending": [
+    },
     {
-      "side": "SELL",
-      "ticker": "ZS",
-      "reason": "1.5-ATR trail"
+      "date": "2026-12-08",
+      "value": 6682.03
     }
   ],
-  "last_close": "2026-12-07"
+  "pending": [],
+  "last_close": "2026-12-08"
 }
