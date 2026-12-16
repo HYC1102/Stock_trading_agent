@@ -1,19 +1,13 @@
 {
   "start_date": "2026-08-05",
   "capital": 8800.0,
-  "cash": 2599.6752786203765,
+  "cash": 3989.566308189901,
   "positions": {
     "WBD": {
       "shares": 51.34237758550513,
       "entry": 30.85,
       "entry_date": "2026-09-30",
       "hi": 30.95
-    },
-    "REGN": {
-      "shares": 1.3870066475907337,
-      "entry": 952.47,
-      "entry_date": "2026-11-13",
-      "hi": 1060.47998046875
     },
     "INSM": {
       "shares": 7.502568346591544,
@@ -844,6 +838,18 @@
       "momentum": "",
       "sentiment": "",
       "combined": ""
+    },
+    {
+      "date": "2026-12-16",
+      "side": "SELL",
+      "ticker": "REGN",
+      "shares": 1.387,
+      "price": 1002.28,
+      "value": 1390.17,
+      "reason": "1.5-ATR trail",
+      "momentum": "",
+      "sentiment": "",
+      "combined": ""
     }
   ],
   "equity": [
@@ -1218,14 +1224,18 @@
     {
       "date": "2026-12-15",
       "value": 6607.39
+    },
+    {
+      "date": "2026-12-16",
+      "value": 6524.92
     }
   ],
   "pending": [
     {
       "side": "SELL",
-      "ticker": "REGN",
+      "ticker": "DIS",
       "reason": "1.5-ATR trail"
     }
   ],
-  "last_close": "2026-12-15"
+  "last_close": "2026-12-16"
 }
