@@ -1220,12 +1220,6 @@
       "value": 6607.39
     }
   ],
-  "pending": [
-    {
-      "side": "SELL",
-      "ticker": "REGN",
-      "reason": "1.5-ATR trail"
-    }
-  ],
+  "pending": [],
   "last_close": "2026-12-15"
 }
