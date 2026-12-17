@@ -1,7 +1,7 @@
 {
   "start_date": "2026-08-05",
   "capital": 8800.0,
-  "cash": 3989.566308189901,
+  "cash": 5246.385793102607,
   "positions": {
     "WBD": {
       "shares": 51.34237758550513,
@@ -14,12 +14,6 @@
       "entry": 170.59,
       "entry_date": "2026-12-01",
       "hi": 170.77000427246094
-    },
-    "DIS": {
-      "shares": 9.99658766673976,
-      "entry": 128.03,
-      "entry_date": "2026-12-01",
-      "hi": 133.17
     }
   },
   "trades": [
@@ -850,6 +844,18 @@
       "momentum": "",
       "sentiment": "",
       "combined": ""
+    },
+    {
+      "date": "2026-12-17",
+      "side": "SELL",
+      "ticker": "DIS",
+      "shares": 9.997,
+      "price": 125.75,
+      "value": 1257.07,
+      "reason": "1.5-ATR trail",
+      "momentum": "",
+      "sentiment": "",
+      "combined": ""
     }
   ],
   "equity": [
@@ -1228,14 +1234,12 @@
     {
       "date": "2026-12-16",
       "value": 6524.92
-    }
-  ],
-  "pending": [
+    },
     {
-      "side": "SELL",
-      "ticker": "DIS",
-      "reason": "1.5-ATR trail"
+      "date": "2026-12-17",
+      "value": 6522.65
     }
   ],
-  "last_close": "2026-12-16"
+  "pending": [],
+  "last_close": "2026-12-17"
 }
