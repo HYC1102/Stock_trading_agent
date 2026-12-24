@@ -1,7 +1,7 @@
 {
   "start_date": "2026-08-05",
   "capital": 8800.0,
-  "cash": 5246.385793102607,
+  "cash": 1332.059455586926,
   "positions": {
     "WBD": {
       "shares": 51.34237758550513,
@@ -14,6 +14,24 @@
       "entry": 170.59,
       "entry_date": "2026-12-01",
       "hi": 170.77000427246094
+    },
+    "MOD": {
+      "shares": 5.150483848772844,
+      "entry": 253.28,
+      "entry_date": "2026-12-24",
+      "hi": 253.3699951171875
+    },
+    "CSCO": {
+      "shares": 9.889428449047122,
+      "entry": 131.91,
+      "entry_date": "2026-12-24",
+      "hi": 132.85000610351562
+    },
+    "FTNT": {
+      "shares": 6.505171262409682,
+      "entry": 200.54,
+      "entry_date": "2026-12-24",
+      "hi": 202.16000366210938
     }
   },
   "trades": [
@@ -856,6 +874,42 @@
       "momentum": "",
       "sentiment": "",
       "combined": ""
+    },
+    {
+      "date": "2026-12-24",
+      "side": "BUY",
+      "ticker": "MOD",
+      "shares": 5.15,
+      "price": 253.28,
+      "value": 1304.51,
+      "reason": "breakout",
+      "momentum": 100.0,
+      "sentiment": 60.6,
+      "combined": 84.2
+    },
+    {
+      "date": "2026-12-24",
+      "side": "BUY",
+      "ticker": "CSCO",
+      "shares": 9.889,
+      "price": 131.91,
+      "value": 1304.51,
+      "reason": "breakout",
+      "momentum": 66.7,
+      "sentiment": 53.2,
+      "combined": 61.3
+    },
+    {
+      "date": "2026-12-24",
+      "side": "BUY",
+      "ticker": "FTNT",
+      "shares": 6.505,
+      "price": 200.54,
+      "value": 1304.51,
+      "reason": "breakout",
+      "momentum": 33.3,
+      "sentiment": 53.3,
+      "combined": 41.3
     }
   ],
   "equity": [
@@ -1254,33 +1308,12 @@
     {
       "date": "2026-12-23",
       "value": 6521.82
-    }
-  ],
-  "pending": [
-    {
-      "side": "BUY",
-      "ticker": "MOD",
-      "price_hint": 253.65,
-      "momentum": 100.0,
-      "sentiment": 60.6,
-      "combined": 84.2
     },
     {
-      "side": "BUY",
-      "ticker": "CSCO",
-      "price_hint": 131.09,
-      "momentum": 66.7,
-      "sentiment": 53.2,
-      "combined": 61.3
-    },
-    {
-      "side": "BUY",
-      "ticker": "FTNT",
-      "price_hint": 199.41,
-      "momentum": 33.3,
-      "sentiment": 53.3,
-      "combined": 41.3
+      "date": "2026-12-24",
+      "value": 6543.47
     }
   ],
-  "last_close": "2026-12-23"
+  "pending": [],
+  "last_close": "2026-12-24"
 }

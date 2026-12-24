@@ -69,3 +69,6 @@ date,side,ticker,shares,price,value,reason,momentum,sentiment,combined
 2026-12-08,SELL,ZS,5.052,275.0,1389.39,1.5-ATR trail,,,
 2026-12-16,SELL,REGN,1.387,1002.28,1390.17,1.5-ATR trail,,,
 2026-12-17,SELL,DIS,9.997,125.75,1257.07,1.5-ATR trail,,,
+2026-12-24,BUY,MOD,5.15,253.28,1304.51,breakout,100.0,60.6,84.2
+2026-12-24,BUY,CSCO,9.889,131.91,1304.51,breakout,66.7,53.2,61.3
+2026-12-24,BUY,FTNT,6.505,200.54,1304.51,breakout,33.3,53.3,41.3
