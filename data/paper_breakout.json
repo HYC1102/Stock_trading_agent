@@ -1256,6 +1256,31 @@
       "value": 6521.82
     }
   ],
-  "pending": [],
+  "pending": [
+    {
+      "side": "BUY",
+      "ticker": "APP",
+      "price_hint": 497.6,
+      "momentum": 100.0,
+      "sentiment": 48.5,
+      "combined": 79.4
+    },
+    {
+      "side": "BUY",
+      "ticker": "RBLX",
+      "price_hint": 75.43,
+      "momentum": 80.0,
+      "sentiment": 64.0,
+      "combined": 73.6
+    },
+    {
+      "side": "BUY",
+      "ticker": "MOD",
+      "price_hint": 253.65,
+      "momentum": 60.0,
+      "sentiment": 60.6,
+      "combined": 60.2
+    }
+  ],
   "last_close": "2026-12-23"
 }
